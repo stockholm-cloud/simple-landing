@@ -4,8 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#000000">
-  <meta name="description" content="Ваша идея — моя реализация. Связь в Telegram — @saintcastle.">
-  <title>Портфолио</title>
+  <meta name="description" content="Лендинги и сайты-портфолио. Обсудить идею можно в Telegram.">
+  <title>Saintcastle — сайты и портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="main.js" defer></script>
 </head>
@@ -13,38 +16,133 @@
   <a class="skip" href="#main">К содержанию</a>
   <header class="top">
     <div class="shell top-inner">
-      <a class="pill pill-outline pill-top" href="https://t.me/saintcastle">Telegram</a>
+      <nav aria-label="Навигация">
+        <a href="#work">Работы</a>
+        <a href="#services">Услуги</a>
+        <a href="#about">Обо мне</a>
+        <a href="#brief">Мини-бриф</a>
+      </nav>
+      <a class="button button-small" href="https://t.me/saintcastle">Telegram</a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" aria-labelledby="intro">
-      <div class="shell hero-content">
-        <h1 id="intro">Ваша идея —<br><em>моя реализация.</em></h1>
-        <div class="hero-actions">
-          <a class="pill pill-primary" href="https://t.me/saintcastle">Обсудить идею</a>
-          <a class="pill pill-outline" href="#contacts">Контакты</a>
-        </div>
+      <div class="hero-copy">
+        <h1 id="intro">ваша монетизация -<br><em>моя реализация</em></h1>
+        <p>Создаю лендинги и сайты-портфолио.</p>
+        <a class="button" href="https://t.me/saintcastle">Обсудить идею</a>
       </div>
-      <div class="meadow" aria-hidden="true">
-        <div class="mist"></div>
-        <img class="plants plants-distant" src="assets/meadow.png" alt="">
-        <img class="plants plants-left" src="assets/meadow.png" alt="" fetchpriority="high">
-        <img class="plants plants-right" src="assets/meadow.png" alt="">
+
+      <div class="showcase" id="work">
+        <div class="light-field" aria-hidden="true"></div>
+        <div class="meadow" aria-hidden="true">
+          <video class="flower-video" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260307_083826_e938b29f-a43a-41ec-a153-3d4730578ab8.mp4" muted loop playsinline preload="metadata" disablepictureinpicture></video>
+          <div class="flower-patch flower-patch-left"></div>
+          <div class="flower-patch flower-patch-right"></div>
+        </div>
+        <div class="work-motion">
+          <div class="work-panel">
+            <div class="window-bar" aria-hidden="true">
+              <span class="window-lights"><i></i><i></i><i></i></span>
+              <span class="window-title">Работы</span>
+            </div>
+            <div class="project">
+              <div class="project-intro">
+                <div>
+                  <h2>Как я сделал этот сайт</h2>
+                  <p>Мой учебный проект — одностраничное портфолио на HTML, CSS и JavaScript.</p>
+                </div>
+                <figure>
+                  <img src="assets/portfolio-preview.jpg" width="1152" height="690" alt="Первый экран портфолио с заголовком и окном «Работы»">
+                  <figcaption>Первый экран до добавления разбора</figcaption>
+                </figure>
+              </div>
+              <ol class="project-steps">
+                <li><strong>Идея</strong> Собрал на одной странице работы, услуги и контакты.</li>
+                <li><strong>Вёрстка</strong> Оформил работы как окно macOS и адаптировал страницу под телефон.</li>
+                <li><strong>Интерактив</strong> Добавил наклон окна за курсором и реакции котика на нажатия.</li>
+              </ol>
+              <div class="cat-demo">
+                <div>
+                  <h3>Как оживает котик</h3>
+                  <p>JavaScript выбирает реакцию и задаёт номер кадра. CSS сдвигает полоску кадров внутри маленького окна, и на экране виден только нужный кадр.</p>
+                </div>
+                <div class="cat-demo-controls">
+                  <div class="demo-cat" aria-hidden="true">
+                    <span class="cat-sprite"></span>
+                    <span class="cat-emotion"></span>
+                  </div>
+                  <button class="button button-small" type="button" id="pet-demo">Погладить</button>
+                  <p class="cat-result" id="cat-result" role="status"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
+    <section class="services shell" id="services" aria-labelledby="services-title">
+      <div class="services-inner">
+        <h2 id="services-title">Услуги</h2>
+        <p class="service-statement">Помогаю превратить идею в сайт. Делаю лендинги и портфолио.</p>
+        <a class="button" href="#brief">Заполнить мини-бриф</a>
+      </div>
+    </section>
+
+    <section class="content-section shell" id="about" aria-labelledby="about-title">
+      <div class="content-inner">
+        <h2 id="about-title">Обо мне</h2>
+        <p>Я учусь создавать сайты. На этом проекте я потренировался собирать страницу на HTML, адаптировать её под разные экраны с помощью CSS и добавлять интерактивность на JavaScript.</p>
+        <p>Дальше хочу делать лендинги и портфолио, на которых легко найти нужную информацию и связаться с автором.</p>
+      </div>
+    </section>
+
+    <section class="content-section shell" id="brief" aria-labelledby="brief-title">
+      <div class="content-inner">
+        <h2 id="brief-title">Мини-бриф</h2>
+        <p>Выбери тип сайта и нужные разделы. Готовый текст можно скопировать для переписки.</p>
+        <form class="brief-form" id="site-brief">
+          <div class="brief-fields">
+            <label for="site-type">Тип сайта</label>
+            <select id="site-type" name="site-type">
+              <option>Лендинг</option>
+              <option>Портфолио</option>
+              <option>Сайт для события</option>
+            </select>
+            <fieldset>
+              <legend>Разделы</legend>
+              <label><input type="checkbox" name="section" value="О проекте"> О проекте</label>
+              <label><input type="checkbox" name="section" value="Услуги"> Услуги</label>
+              <label><input type="checkbox" name="section" value="Работы"> Работы</label>
+              <label><input type="checkbox" name="section" value="Контакты"> Контакты</label>
+            </fieldset>
+          </div>
+          <div class="brief-output">
+            <label for="brief-text">Текст заявки</label>
+            <textarea id="brief-text" rows="5" readonly></textarea>
+            <div class="brief-actions">
+              <button class="button button-small" id="copy-brief" type="button">Скопировать</button>
+              <a href="https://t.me/saintcastle">Открыть Telegram</a>
+            </div>
+            <p id="copy-status" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
   </main>
 
-  <footer id="contacts" aria-label="Контакты">
-    <div class="shell footer-inner">
-      <div class="cat-track">
-        <button class="cat" type="button" aria-label="Погладить котёнка"></button>
-      </div>
-      <div class="footer-links">
-        <a class="footer-contact" href="https://t.me/saintcastle">Telegram @saintcastle</a>
-        <a class="footer-contact" href="https://github.com/stockholm-cloud">GitHub @stockholm-cloud</a>
-      </div>
+  <footer class="shell footer">
+    <div class="cat-track">
+      <button class="cat" type="button" aria-label="Погладить котика">
+        <span class="cat-sprite" aria-hidden="true"></span>
+        <span class="cat-emotion" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="footer-links">
+      <a href="https://t.me/saintcastle">Telegram</a>
+      <a href="https://github.com/stockholm-cloud">GitHub</a>
     </div>
   </footer>
   <div class="pointer-dot" aria-hidden="true"></div>
