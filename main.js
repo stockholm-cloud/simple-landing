@@ -20,7 +20,7 @@ function renderMotion() {
   const textProgress = (viewport * 0.94 - textBounds.top) / (viewport * 0.52);
   words.forEach((word, index) => {
     const progress = Math.max(0, Math.min(1, textProgress * words.length - index));
-    word.style.setProperty('--word-tone', Math.round(127 + progress * 128));
+    word.style.setProperty('--word-reveal', Math.round(progress * 100) + '%');
   });
 }
 
